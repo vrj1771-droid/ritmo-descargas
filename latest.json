@@ -1,66 +1,66 @@
 {
   "schema_version": 1,
-  "published_at": "2026-11-07T21:35:23.660837+00:00",
+  "published_at": "2026-11-08T07:18:44.686304+00:00",
   "releases": [
     {
       "platform": "android",
       "version": "1.0.7",
-      "build": 11,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7/ritmo-supabase.apk",
-      "sha256": "2f816ecc1658c570e375e4cee85d0a3c0920461bca627cc7eb5a170f0e37ed90",
-      "bytes": 96814301,
-      "published_at": "2026-11-07T21:35:23.660837+00:00",
-      "notes": "# Ritmo 1.0.7 · Novedades\n\nRegistrar tu comida es más fácil. Lo que vas añadiendo ya no se pierde si sales:\nRitmo te avisa para terminarlo. Pega, escribe o dicta una receta y Ritmo reconoce\ncada ingrediente; también puedes leerla de un enlace o de una foto, y quitar o\ncambiar ingredientes al registrarla.\n\nEncuentra lo que comes fuera: 290 platillos de 28 cadenas con sus tamaños, 64\nproductos de tienda y cientos de recetas nuevas. Ritmo te da consejos al registrar\ny te sugiere una versión parecida y más ligera de lo que comiste, según cómo comes.\n\nEl gimnasio usa kilos o libras, compara tu fuerza y arma tu rutina con los minutos\nque tienes y el material de tu lugar.\n\nTu racha ahora cuenta comida, agua, ejercicio y sueño: con 3 de 4 la mantienes\n(desde mañana). La estrella pide proteína, carbohidratos y agua cerca de tu meta y\ngrasa en buen rango.\n\nLos avisos aprenden tus horarios y traen ilustraciones de tu Ritmi. Los fondos de\nla racha son más detallados, el Rey Calabaza tiene animaciones nuevas y varios\nRitmis pueden estar juntos en Mi día.\n\nDesde el 1 de diciembre llega la Navidad: regalos debajo del árbol, enciende el\nárbol con tus amigos, piñata y posada en línea, carta a Ritmi Santa, prendas,\nrecetas navideñas con su versión ligera, y en Año Nuevo las 12 uvas y la rosca.\n\nAl abrir la app se te pedirá aceptar los términos y el aviso de privacidad nuevos."
+      "build": 12,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-supabase.apk",
+      "sha256": "ac1a1f6be453bb68ba28aa115d9724e6d1b6a39b6336caa010f8ea71b1759d87",
+      "bytes": 97011605,
+      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     },
     {
       "platform": "android-armeabi-v7a",
       "version": "1.0.7",
-      "build": 11,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7/ritmo-supabase-armeabi-v7a.apk",
-      "sha256": "7a69a510b92fde6f07882d8de2ab21ad5c9412110be8c5fdb2fb2f7407bb14b8",
-      "bytes": 89571159,
-      "published_at": "2026-11-07T21:35:23.660837+00:00",
-      "notes": "# Ritmo 1.0.7 · Novedades\n\nRegistrar tu comida es más fácil. Lo que vas añadiendo ya no se pierde si sales:\nRitmo te avisa para terminarlo. Pega, escribe o dicta una receta y Ritmo reconoce\ncada ingrediente; también puedes leerla de un enlace o de una foto, y quitar o\ncambiar ingredientes al registrarla.\n\nEncuentra lo que comes fuera: 290 platillos de 28 cadenas con sus tamaños, 64\nproductos de tienda y cientos de recetas nuevas. Ritmo te da consejos al registrar\ny te sugiere una versión parecida y más ligera de lo que comiste, según cómo comes.\n\nEl gimnasio usa kilos o libras, compara tu fuerza y arma tu rutina con los minutos\nque tienes y el material de tu lugar.\n\nTu racha ahora cuenta comida, agua, ejercicio y sueño: con 3 de 4 la mantienes\n(desde mañana). La estrella pide proteína, carbohidratos y agua cerca de tu meta y\ngrasa en buen rango.\n\nLos avisos aprenden tus horarios y traen ilustraciones de tu Ritmi. Los fondos de\nla racha son más detallados, el Rey Calabaza tiene animaciones nuevas y varios\nRitmis pueden estar juntos en Mi día.\n\nDesde el 1 de diciembre llega la Navidad: regalos debajo del árbol, enciende el\nárbol con tus amigos, piñata y posada en línea, carta a Ritmi Santa, prendas,\nrecetas navideñas con su versión ligera, y en Año Nuevo las 12 uvas y la rosca.\n\nAl abrir la app se te pedirá aceptar los términos y el aviso de privacidad nuevos."
+      "build": 12,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-supabase-armeabi-v7a.apk",
+      "sha256": "d33af6abc537a22559f219e4bac7344aedc77d30bb03f0a204b05f381f8a96ac",
+      "bytes": 89768463,
+      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     },
     {
       "platform": "windows",
       "version": "1.0.7",
-      "build": 11,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7/ritmo-windows.zip",
-      "sha256": "9aa346dc37e13eef9044c908d1bdb34fc3ecfde40666b1e9efb8565af726e986",
-      "bytes": 55093331,
-      "published_at": "2026-11-07T21:35:23.660837+00:00",
-      "notes": "# Ritmo 1.0.7 · Novedades\n\nRegistrar tu comida es más fácil. Lo que vas añadiendo ya no se pierde si sales:\nRitmo te avisa para terminarlo. Pega, escribe o dicta una receta y Ritmo reconoce\ncada ingrediente; también puedes leerla de un enlace o de una foto, y quitar o\ncambiar ingredientes al registrarla.\n\nEncuentra lo que comes fuera: 290 platillos de 28 cadenas con sus tamaños, 64\nproductos de tienda y cientos de recetas nuevas. Ritmo te da consejos al registrar\ny te sugiere una versión parecida y más ligera de lo que comiste, según cómo comes.\n\nEl gimnasio usa kilos o libras, compara tu fuerza y arma tu rutina con los minutos\nque tienes y el material de tu lugar.\n\nTu racha ahora cuenta comida, agua, ejercicio y sueño: con 3 de 4 la mantienes\n(desde mañana). La estrella pide proteína, carbohidratos y agua cerca de tu meta y\ngrasa en buen rango.\n\nLos avisos aprenden tus horarios y traen ilustraciones de tu Ritmi. Los fondos de\nla racha son más detallados, el Rey Calabaza tiene animaciones nuevas y varios\nRitmis pueden estar juntos en Mi día.\n\nDesde el 1 de diciembre llega la Navidad: regalos debajo del árbol, enciende el\nárbol con tus amigos, piñata y posada en línea, carta a Ritmi Santa, prendas,\nrecetas navideñas con su versión ligera, y en Año Nuevo las 12 uvas y la rosca.\n\nAl abrir la app se te pedirá aceptar los términos y el aviso de privacidad nuevos."
+      "build": 12,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-windows.zip",
+      "sha256": "aea4e02ee6c56dcb7732a212ddc38bbd61968ff1f92a05fb63646da75dd674e8",
+      "bytes": 55185901,
+      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     },
     {
       "platform": "web",
       "version": "1.0.7",
-      "build": 11,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7/ritmo-web.zip",
-      "sha256": "82b39fffdb10a1d1a6318e70901d481d47bd7b8d877b004d40c8bef21b2f823d",
-      "bytes": 49062096,
-      "published_at": "2026-11-07T21:35:23.660837+00:00",
-      "notes": "# Ritmo 1.0.7 · Novedades\n\nRegistrar tu comida es más fácil. Lo que vas añadiendo ya no se pierde si sales:\nRitmo te avisa para terminarlo. Pega, escribe o dicta una receta y Ritmo reconoce\ncada ingrediente; también puedes leerla de un enlace o de una foto, y quitar o\ncambiar ingredientes al registrarla.\n\nEncuentra lo que comes fuera: 290 platillos de 28 cadenas con sus tamaños, 64\nproductos de tienda y cientos de recetas nuevas. Ritmo te da consejos al registrar\ny te sugiere una versión parecida y más ligera de lo que comiste, según cómo comes.\n\nEl gimnasio usa kilos o libras, compara tu fuerza y arma tu rutina con los minutos\nque tienes y el material de tu lugar.\n\nTu racha ahora cuenta comida, agua, ejercicio y sueño: con 3 de 4 la mantienes\n(desde mañana). La estrella pide proteína, carbohidratos y agua cerca de tu meta y\ngrasa en buen rango.\n\nLos avisos aprenden tus horarios y traen ilustraciones de tu Ritmi. Los fondos de\nla racha son más detallados, el Rey Calabaza tiene animaciones nuevas y varios\nRitmis pueden estar juntos en Mi día.\n\nDesde el 1 de diciembre llega la Navidad: regalos debajo del árbol, enciende el\nárbol con tus amigos, piñata y posada en línea, carta a Ritmi Santa, prendas,\nrecetas navideñas con su versión ligera, y en Año Nuevo las 12 uvas y la rosca.\n\nAl abrir la app se te pedirá aceptar los términos y el aviso de privacidad nuevos."
+      "build": 12,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-web.zip",
+      "sha256": "5d7eeb379534017a4b415b29b70fad72ee9b3bebc62bc0c0ad456c90fd85f774",
+      "bytes": 49089142,
+      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     },
     {
       "platform": "ios",
       "version": "1.0.7",
-      "build": 11,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7/ritmo-supabase-ios.ipa",
-      "sha256": "e32ea1f5f3c42efd2251c08dfde654b29b2491d0e32dfd36ff86a8a84135bfa8",
-      "bytes": 49919044,
-      "published_at": "2026-11-07T21:35:23.660837+00:00",
-      "notes": "# Ritmo 1.0.7 · Novedades\n\nRegistrar tu comida es más fácil. Lo que vas añadiendo ya no se pierde si sales:\nRitmo te avisa para terminarlo. Pega, escribe o dicta una receta y Ritmo reconoce\ncada ingrediente; también puedes leerla de un enlace o de una foto, y quitar o\ncambiar ingredientes al registrarla.\n\nEncuentra lo que comes fuera: 290 platillos de 28 cadenas con sus tamaños, 64\nproductos de tienda y cientos de recetas nuevas. Ritmo te da consejos al registrar\ny te sugiere una versión parecida y más ligera de lo que comiste, según cómo comes.\n\nEl gimnasio usa kilos o libras, compara tu fuerza y arma tu rutina con los minutos\nque tienes y el material de tu lugar.\n\nTu racha ahora cuenta comida, agua, ejercicio y sueño: con 3 de 4 la mantienes\n(desde mañana). La estrella pide proteína, carbohidratos y agua cerca de tu meta y\ngrasa en buen rango.\n\nLos avisos aprenden tus horarios y traen ilustraciones de tu Ritmi. Los fondos de\nla racha son más detallados, el Rey Calabaza tiene animaciones nuevas y varios\nRitmis pueden estar juntos en Mi día.\n\nDesde el 1 de diciembre llega la Navidad: regalos debajo del árbol, enciende el\nárbol con tus amigos, piñata y posada en línea, carta a Ritmi Santa, prendas,\nrecetas navideñas con su versión ligera, y en Año Nuevo las 12 uvas y la rosca.\n\nAl abrir la app se te pedirá aceptar los términos y el aviso de privacidad nuevos."
+      "build": 12,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-supabase-ios.ipa",
+      "sha256": "ab6022b30f7b3b3e684abeb4a2c9185d1a5ff7c725861d341a79844bf8e33b65",
+      "bytes": 49998798,
+      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     },
     {
       "platform": "ios-sin-widgets",
       "version": "1.0.7",
-      "build": 11,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7/ritmo-ios-sin-widgets.ipa",
-      "sha256": "f58c6c8e75e1c6f0f636480040d376c01d7484b023228f17e4881d990123d3df",
-      "bytes": 49460043,
-      "published_at": "2026-11-07T21:35:23.660837+00:00",
-      "notes": "# Ritmo 1.0.7 · Novedades\n\nRegistrar tu comida es más fácil. Lo que vas añadiendo ya no se pierde si sales:\nRitmo te avisa para terminarlo. Pega, escribe o dicta una receta y Ritmo reconoce\ncada ingrediente; también puedes leerla de un enlace o de una foto, y quitar o\ncambiar ingredientes al registrarla.\n\nEncuentra lo que comes fuera: 290 platillos de 28 cadenas con sus tamaños, 64\nproductos de tienda y cientos de recetas nuevas. Ritmo te da consejos al registrar\ny te sugiere una versión parecida y más ligera de lo que comiste, según cómo comes.\n\nEl gimnasio usa kilos o libras, compara tu fuerza y arma tu rutina con los minutos\nque tienes y el material de tu lugar.\n\nTu racha ahora cuenta comida, agua, ejercicio y sueño: con 3 de 4 la mantienes\n(desde mañana). La estrella pide proteína, carbohidratos y agua cerca de tu meta y\ngrasa en buen rango.\n\nLos avisos aprenden tus horarios y traen ilustraciones de tu Ritmi. Los fondos de\nla racha son más detallados, el Rey Calabaza tiene animaciones nuevas y varios\nRitmis pueden estar juntos en Mi día.\n\nDesde el 1 de diciembre llega la Navidad: regalos debajo del árbol, enciende el\nárbol con tus amigos, piñata y posada en línea, carta a Ritmi Santa, prendas,\nrecetas navideñas con su versión ligera, y en Año Nuevo las 12 uvas y la rosca.\n\nAl abrir la app se te pedirá aceptar los términos y el aviso de privacidad nuevos."
+      "build": 12,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-ios-sin-widgets.ipa",
+      "sha256": "6e9d263f6b0eac82815e10ba4afd0df6f5923966431bb9fdc64c73631f585d6c",
+      "bytes": 49541184,
+      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     }
   ]
 }
