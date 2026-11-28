@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
-  "published_at": "2026-11-08T07:18:44.686304+00:00",
+  "published_at": "2026-11-28T18:08:28.1318122+00:00",
   "releases": [
     {
       "platform": "android",
-      "version": "1.0.7",
-      "build": 12,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-supabase.apk",
-      "sha256": "ac1a1f6be453bb68ba28aa115d9724e6d1b6a39b6336caa010f8ea71b1759d87",
-      "bytes": 97011605,
-      "published_at": "2026-11-08T07:18:44.686304+00:00",
-      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
+      "version": "1.0.9",
+      "build": 14,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.9-build14/ritmo-supabase.apk",
+      "sha256": "5afd6ee9799df066dd553fda2cdb59db2819ea45570e57ab3d582b89b5c5dcc3",
+      "bytes": 78490335,
+      "published_at": "2026-11-28T18:08:28.1318122+00:00",
+      "notes": "Navidad en Ritmo, calendario de Adviento, Galletita y nueva pantalla Hoy."
     },
     {
       "platform": "android-armeabi-v7a",
-      "version": "1.0.7",
-      "build": 12,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-supabase-armeabi-v7a.apk",
-      "sha256": "d33af6abc537a22559f219e4bac7344aedc77d30bb03f0a204b05f381f8a96ac",
-      "bytes": 89768463,
-      "published_at": "2026-11-08T07:18:44.686304+00:00",
-      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
+      "version": "1.0.9",
+      "build": 14,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.9-build14/ritmo-supabase-armeabi-v7a.apk",
+      "sha256": "f2cd6caf3fc7e19081d2ceb83d2c70553b028a1d4fa86253e0a31ec775a4a8bd",
+      "bytes": 72230231,
+      "published_at": "2026-11-28T18:08:28.1318122+00:00",
+      "notes": "Navidad en Ritmo, calendario de Adviento, Galletita y nueva pantalla Hoy."
     },
     {
       "platform": "windows",
-      "version": "1.0.7",
-      "build": 12,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-windows.zip",
-      "sha256": "aea4e02ee6c56dcb7732a212ddc38bbd61968ff1f92a05fb63646da75dd674e8",
-      "bytes": 55185901,
-      "published_at": "2026-11-08T07:18:44.686304+00:00",
-      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
+      "version": "1.0.9",
+      "build": 14,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.9-build14/ritmo-windows.zip",
+      "sha256": "24a4336d24a205ecd28e98ca3ac0627ff548e126a22ffa4d830193d9281f47a4",
+      "bytes": 42165331,
+      "published_at": "2026-11-28T18:08:28.1318122+00:00",
+      "notes": "Navidad en Ritmo, calendario de Adviento, Galletita y nueva pantalla Hoy."
     },
     {
       "platform": "web",
-      "version": "1.0.7",
-      "build": 12,
-      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-web.zip",
-      "sha256": "5d7eeb379534017a4b415b29b70fad72ee9b3bebc62bc0c0ad456c90fd85f774",
-      "bytes": 49089142,
-      "published_at": "2026-11-08T07:18:44.686304+00:00",
-      "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
+      "version": "1.0.9",
+      "build": 14,
+      "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.9-build14/ritmo-web.zip",
+      "sha256": "6139bd7f369eb44e16ee5b8e2d4cb33eadb70af68f3081b195eadc2273989cd6",
+      "bytes": 37520151,
+      "published_at": "2026-11-28T18:08:28.1318122+00:00",
+      "notes": "Navidad en Ritmo, calendario de Adviento, Galletita y nueva pantalla Hoy."
     },
     {
       "platform": "ios",
@@ -49,7 +49,7 @@
       "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-supabase-ios.ipa",
       "sha256": "ab6022b30f7b3b3e684abeb4a2c9185d1a5ff7c725861d341a79844bf8e33b65",
       "bytes": 49998798,
-      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "published_at": "2026-11-08T01:18:44.686304-06:00",
       "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://github.com/vrj1771-droid/ritmo-descargas/releases/download/v1.0.7-build12/ritmo-ios-sin-widgets.ipa",
       "sha256": "6e9d263f6b0eac82815e10ba4afd0df6f5923966431bb9fdc64c73631f585d6c",
       "bytes": 49541184,
-      "published_at": "2026-11-08T07:18:44.686304+00:00",
+      "published_at": "2026-11-08T01:18:44.686304-06:00",
       "notes": "# Ritmo 1.0.7 (build 12) · Novedades\n\nTu racha ya no se corta por un descanso de más: si marcas un día de descanso fuera\nde tu cupo de la semana, ese día solo deja de contar como ejercicio; con tu comida,\ntu sueño y tu agua lo sigues completando.\n\nVarios Ritmis juntos en Mi día ahora caminan, pasean y conviven según se llevan: se\nabrazan, chocan las manos, platican o se saludan. Toca a uno y todos llegan con él a\nhacer la ola, un abrazo de grupo o un bailecito en rueda. Toca la pelota y sale\nvolando.\n\nPara el fin de año: Ritmi Santa llega en su trineo el 24 y 25 de diciembre a\nentregarle un regalo a tu Ritmi, \"Tu Ritmo 2026\" con tu año en historias y una\ntarjeta para compartir (la primera vez que la compartes ganas 3 deseos), el tema\nFin de año, la cuenta regresiva del 31 y \"¡Feliz 2027!\" con los Lentes 2027 de\nregalo."
     }
   ]
